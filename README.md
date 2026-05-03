@@ -52,7 +52,7 @@ I am building my skills step-by-step through practical Linux and Git exercises:
 To become a highly skilled **Cloud Engineer** with expertise in:
 
 - Linux Systems Administration  
-- Cloud Platforms (AWS / Azure / GCP)  
+- Cloud Platforms (AWS)  
 - DevOps Tools & Practices  
 - Automation & Infrastructure Management  
 
